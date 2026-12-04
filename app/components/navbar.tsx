@@ -5,10 +5,10 @@ import {usePathname} from "next/navigation";
 
  const links = [
         {href: "/", label: "Home"},
-        {href: "/blog", label: "Blog"},
-        {href: "/plan", label: "Plan"},
-        {href: "/aboutus", label: "About Us"},
-        {href: "/installation", label: "Installation"}
+        {href: "web_pages/blog", label: "Blog"},
+        {href: "web_pages/plan", label: "Plan"},
+        {href: "web_pages/aboutus", label: "About Us"},
+        {href: "web_pages/installation", label: "Installation"}
     ];
 
 export default function Navbar() {
