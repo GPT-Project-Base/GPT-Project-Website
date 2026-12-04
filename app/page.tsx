@@ -1,4 +1,4 @@
-import Image from "next/image";
+//import Image from "next/image";
 
 /* This is the home page! */
 export default function Home() {
@@ -27,14 +27,14 @@ export default function Home() {
           <p className="text-center">placeholder</p>
         </div>
         <div className="text-center max-w-sm mx-auto">
-          <h2 className="text-3xl font-bold py-4">Watch It Evolve</h2>
+          <h3 className="text-3xl font-bold py-4">Watch It Evolve</h3>
           <p>Visualize how interactions happen between individuals and observe how behaviors and opinions evolve through a simulation.</p>
         </div>
       </div>
 
       <div className="flex flex-row grid grid-cols-2 justify-around justify-content pb-30">
         <div className="text-center max-w-sm mx-auto">
-          <h2 className="text-3xl font-bold py-4">Analyze the Results</h2>
+          <h4 className="text-3xl font-bold py-4">Analyze the Results</h4>
           <p>Explore emerging patterns in behaviors and opinions, compare outcomes, and investigate the different variables that influence your simulated population.</p>
         </div>
       </div>
