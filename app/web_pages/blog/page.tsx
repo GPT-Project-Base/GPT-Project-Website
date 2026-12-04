@@ -10,7 +10,7 @@ export default function Blog() {
                 <h1 className="pt-30 text-5xl font-bold text-center text-black">
                     Blog Updates
                 </h1>
-                <p className="font-medium text-lg pt-10 mx-20 text-center max-w-3xl mx-auto">
+                <p className="font-medium text-lg pt-10 text-center max-w-3xl mx-auto">
                     Read about our latest updates and what we've been working on for the GPT Project. We will be posting updates on progress, features, and comments on the project as it develops.
                 </p>
             </div>
