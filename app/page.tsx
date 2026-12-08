@@ -3,7 +3,7 @@
 /* This is the home page! */
 export default function Home() {
   return (
-    <div className="bg-[#D4CBB1] min-h-screen">
+    <div className="bg-[#D4CBB1] min-h-screen text-black">
 
       <div className="flex flex-col text-center">
         <h1 className="pt-30 text-5xl font-bold text-center text-black">

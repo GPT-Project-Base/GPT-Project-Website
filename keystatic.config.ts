@@ -9,14 +9,13 @@ export default config({
         posts: collection({
             label: "Blog Posts",
             slugField: "title",
-            path: "content/posts/*",
-            format: { contentField: "content" },
+            path: "content/blog-posts/*",
             schema: {
                 // Title, author, date, and the update text for the blog card
                 title: fields.slug({ name: { label: "Title"}}),
                 author : fields.text({ label: "Author"}),
                 date: fields.date({ label: "Date", defaultValue: { kind: "today" }}),
-                update: fields.text({ label: "Update", }),
+                text: fields.text({ label: "Updates on the project" }),
             },
         }),
     },
