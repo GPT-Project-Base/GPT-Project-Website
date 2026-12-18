@@ -15,7 +15,7 @@ export default async function Blog() {
     blogPosts.sort((a, b) => (b.entry.date ?? "").localeCompare(a.entry.date ?? ""));
 
     return(
-        <div className="bg-[#D4CBB1] min-h-screen">
+        <div className="bg-[#E4F2EA] min-h-screen">
             <div className="flex flex-col text-center sm:p-5">
                 <h1 className="pt-30 text-5xl font-medium text-center text-black">
                     Blog Updates
