@@ -31,7 +31,7 @@ export default async function Blog() {
             </div>
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 flex flex-col gap-4 pt-20">
                     {blogPosts.map(({ slug, entry }) => (
-                        <div key={slug} className="bg-[#EFE9D8] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10">
+                        <div key={slug} className="bg-[#EFE9D8] border-3 border-[#0c2c47] rounded-lg p-4 items-center mx-10">
                             <h2 className="text-2xl font-bold">{entry.title}</h2>
                             <p className="text-lg my-2">{entry.text}</p>
                             <p className="text-sm text-[#5C4B34]">By {entry.author} on {entry.date}</p>

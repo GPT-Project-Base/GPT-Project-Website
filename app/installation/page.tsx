@@ -1,7 +1,7 @@
 /* this is the installation page */
 export default function Installation() {
     return(
-        <div className="min-h-screen bg-[#D4CBB1]">
+        <div className="min-h-screen bg-[#E4F2EA]">
             <div className="flex flex-col items-center"> 
                 <h1 className="text-5xl font-medium pt-30 text-center">
                     Installation
