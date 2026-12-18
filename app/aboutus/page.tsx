@@ -18,27 +18,27 @@ export default function AboutUs() {
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 sm:px-5 sm:pb-10 lg:grid-cols-5 gap-4 pt-20">
-                    <div className="bg-[#efeae6] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10 shadow-md">
+                    <div className="bg-[#dae9f5] border-3 border-[#0c2c47] rounded-lg p-4 items-center mx-10 shadow-md">
                         {/* <Image src="" alt="Christian Figeroa" width={200} height={200} className="rounded-full mx-auto"/> */}
                         <h2 className="text-2xl font-bold pt-4">Christian Figeroa</h2>
                         <p className="text-lg my-2">Backend Developer</p>
                     </div>
-                    <div className="bg-[#EFE9D8] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10 shadow-md">
+                    <div className="bg-[#dae9f5] border-3 border-[#0c2c47] rounded-lg p-4 items-center mx-10 shadow-md">
                         {/* <Image src="" alt="Isamar Martinez" width={200} height={200} className="rounded-full mx-auto"/> */}
                         <h2 className="text-2xl font-bold pt-4">Isamar Martinez</h2>
                         <p className="text-lg my-2">Frontend Developer</p>
                     </div>
-                    <div className="bg-[#EFE9D8] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10 shadow-md">
+                    <div className="bg-[#dae9f5] border-3 border-[#0c2c47] rounded-lg p-4 items-center mx-10 shadow-md">
                         {/* <Image src="" alt="Rafael Apostol" width={200} height={200} className="rounded-full mx-auto"/> */}
                         <h2 className="text-2xl font-bold pt-4">Rafael Apostol</h2>
                         <p className="text-lg my-2">Visualizer Developer</p>
                     </div>
-                    <div className="bg-[#EFE9D8] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10 shadow-md">
+                    <div className="bg-[#dae9f5] border-3 border-[#0c2c47] rounded-lg p-4 items-center mx-10 shadow-md">
                         {/* <Image src="" alt="Diego Martinez" width={200} height={200} className="rounded-full mx-auto"/> */}
                         <h2 className="text-2xl font-bold pt-4">Diego Martinez</h2>
                         <p className="text-lg my-2">ML Engineer</p>
                     </div>
-                    <div className="bg-[#EFE9D8] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10 shadow-md">
+                    <div className="bg-[#dae9f5] border-3 border-[#0c2c47] rounded-lg p-4 items-center mx-10 shadow-md">
                         {/* <Image src="" alt="Chutiwat Nontavarnit" width={200} height={200} className="rounded-full mx-auto"/> */}
                         <h2 className="text-2xl font-bold pt-4">Chutiwat Nontavarnit</h2>
                         <p className="text-lg my-2">Researcher</p>
