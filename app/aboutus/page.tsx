@@ -4,7 +4,7 @@ import Image from "next/image";
 export default function AboutUs() {
 
     return(
-        <div className="min-h-screen bg-[#D4CBB1]">
+        <div className="min-h-screen bg-[#E4F2EA]">
             <div className="flex flex-col text-center sm:px-5">
                 <h1 className="pt-30 text-5xl font-medium text-center text-black">
                     About Team GPT
@@ -18,7 +18,7 @@ export default function AboutUs() {
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 sm:px-5 sm:pb-10 lg:grid-cols-5 gap-4 pt-20">
-                    <div className="bg-[#EFE9D8] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10 shadow-md">
+                    <div className="bg-[#efeae6] border-3 border-[#5C4B34] rounded-lg p-4 items-center mx-10 shadow-md">
                         {/* <Image src="" alt="Christian Figeroa" width={200} height={200} className="rounded-full mx-auto"/> */}
                         <h2 className="text-2xl font-bold pt-4">Christian Figeroa</h2>
                         <p className="text-lg my-2">Backend Developer</p>
